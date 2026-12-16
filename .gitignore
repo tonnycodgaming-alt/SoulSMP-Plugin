@@ -1,0 +1,23 @@
+# Maven
+Paper-Plugin/target/
+Paper-Plugin/.classpath
+Paper-Plugin/.project
+Paper-Plugin/.settings/
+
+# Local server/runtime data
+*.db
+*.db-shm
+*.db-wal
+logs/
+crash-reports/
+world/
+world_nether/
+world_the_end/
+backups/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
